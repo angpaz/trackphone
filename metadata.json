@@ -1,0 +1,5 @@
+{
+  "name": "iPhone Market Tracker",
+  "description": "Tracks used iPhone prices on kleinanzeigen.de using a scraper, SQLite database, and provides a market overview dashboard.",
+  "requestFramePermissions": []
+}
